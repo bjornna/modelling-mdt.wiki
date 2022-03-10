@@ -1,7 +1,11 @@
 = TNM Classifications 
+
+== Background 
 A system based on information models will use attributes in the information model to describe attributes of a clinical concept. For TNM classification in an openEHR based system we will use a combination of anatomical location and a generic term for the TNM codes. 
 
-The following set of codes is the ones to be used within the openEHR Templates 
+== Terminologies
+
+The following set of SNOMED-CT codes will be used within the openEHR Templates.
 
 |====
 |Code | Value |Comment
