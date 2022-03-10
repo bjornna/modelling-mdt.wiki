@@ -43,3 +43,26 @@ The following set of SNOMED-CT codes will be used within the openEHR Templates.
 |27167007 | MX category (finding) |
 
 |==== 
+
+
+
+
+
+== Organ specific codes 
+The following list T-codes specific for prostate. 
+
+WARNING:: We do not recommend such specific codes for openEHR based systems. The semantic meaning of the codes will be defined by a combination of antatomical location and generic T-codes. 
+
+.SNOMED-CT binding for T classification of prostate cancer 
+[source]
+----
+369833007	T1a - Histologisk påvist kreft ≤ 5% av transuretralt reseceret prostatavev
+369834001	T1b - Histologisk påvist kreft > 5% av transuretralt reseceret prostatavev
+369835000	T1c - Histologisk kreft påvist ved nålebiopsi
+384984004	T2a - Tumor involverer halvdelen eller mindre av den ene prostatahalvdelen
+384985003	T2b - Tumor involverer mer enn en prostatahalvdel
+384986002	T2c - Tumor involverer begge halvdeler av prostata
+369838003	T3a - Ekstraprostatisk vekst
+369839006	T3b - Innvekst i vesikler
+384990000	T4 - Innvekst i omkringliggende vev
+----
