@@ -1,0 +1,41 @@
+= TNM Classifications 
+A system based on information models will use attributes in the information model to describe attributes of a clinical concept. For TNM classification in an openEHR based system we will use a combination of anatomical location and a generic term for the TNM codes. 
+
+The following set of codes is the ones to be used within the openEHR Templates 
+
+|====
+|Code | Value |Comment
+3+|Tumor stage finding (finding)
+|23351008 | T1 category (finding) |
+|261646003 | Tumor stage T1a (finding) |
+|261649005 | Tumor stage T1b (finding) |
+|261650005 | Tumor stage T1c (finding) |
+|67673008 | T2 category (finding) |
+|261651009 | Tumor stage T2a (finding) |
+|261652002 | Tumor stage T2b (finding) |
+|261653007 | Tumor stage T2c (finding) |
+|14410001 | T3 category (finding) |
+|261654001 | Tumor stage T3a (finding) |
+|261655000 | Tumor stage T3b (finding) |
+|261658003 | Tumor stage T3c (finding) |
+|65565005 | T4 category (finding) |
+|261659006 | Tumor stage T4a (finding) |
+|261660001 | Tumor stage T4b (finding) |
+|261661002 | Tumor stage T4c (finding) |
+
+3+|Node category finding (finding)
+|62455006 | N0 category (finding) |
+|53623008 | N1 category (finding) |
+|46059003 | N2 category (finding) |
+|5856006 | N3 category (finding) |
+|79420006 | NX category (finding) |
+
+3+| Metastasis category finding (finding)
+|30893008 | M0 category (finding) |
+|55440008 | M1 category (finding) |
+|258297005 | Metastasis stage M2 (finding) |
+|258298000 | Metastasis stage M3 (finding) |
+|258299008 | Metastasis stage M4 (finding) |
+|27167007 | MX category (finding) |
+
+|==== 
