@@ -66,3 +66,14 @@ WARNING:: We do not recommend such specific codes for openEHR based systems. The
 369839006	T3b - Innvekst i vesikler
 384990000	T4 - Innvekst i omkringliggende vev
 ----
+
+
+.Clinical stages 
+|====
+|Code |Text| Desc
+|718465002 | Clinical stage 0 (finding) |
+|13104003 | Clinical stage I (finding) |
+|60333009 | Clinical stage II (finding) |
+|50283003 | Clinical stage III (finding) |
+|2640006 | Clinical stage IV (finding) |
+|====
