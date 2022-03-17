@@ -44,8 +44,27 @@ The following set of SNOMED-CT codes will be used within the openEHR Templates.
 
 |==== 
 
+=== Clinical stages
+.Clinical stages 
+|====
+|Code |Text| Desc
+|718465002 | Clinical stage 0 (finding) |
+|13104003 | Clinical stage I (finding) |
+|60333009 | Clinical stage II (finding) |
+|50283003 | Clinical stage III (finding) |
+|2640006 | Clinical stage IV (finding) |
+|====
+=== Edition of TNM Classifications 
+We will use the following terminology to define the different edition of TNM classifications: 
+This is the current version used by most clinicians today: https://www.wiley.com/en-us/TNM+Classification+of+Malignant+Tumours%2C+8th+Edition-p-9781119263562[TNM Classification of Malignant Tumours, 8th Edition]
 
-
+[source]
+----
+UICC-TNM-VERSION::Edition6::UICC TNM Versjon 6
+UICC-TNM-VERSION::Edition7::UICC TNM Versjon 7
+UICC-TNM-VERSION::Edition8::UICC TNM Versjon 8
+UICC-TNM-VERSION::Edition9::UICC TNM Versjon 9
+----
 
 
 == Organ specific codes 
@@ -68,12 +87,3 @@ WARNING:: We do not recommend such specific codes for openEHR based systems. The
 ----
 
 
-.Clinical stages 
-|====
-|Code |Text| Desc
-|718465002 | Clinical stage 0 (finding) |
-|13104003 | Clinical stage I (finding) |
-|60333009 | Clinical stage II (finding) |
-|50283003 | Clinical stage III (finding) |
-|2640006 | Clinical stage IV (finding) |
-|====
