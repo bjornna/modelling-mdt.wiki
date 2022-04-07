@@ -10,6 +10,7 @@ The following set of SNOMED-CT codes will be used within the openEHR Templates.
 |====
 |Code | Value |Comment
 3+|Tumor stage finding (finding)
+|58790005| T0 category (finding)|
 |23351008 | T1 category (finding) |
 |261646003 | Tumor stage T1a (finding) |
 |261649005 | Tumor stage T1b (finding) |
@@ -26,6 +27,7 @@ The following set of SNOMED-CT codes will be used within the openEHR Templates.
 |261659006 | Tumor stage T4a (finding) |
 |261660001 | Tumor stage T4b (finding) |
 |261661002 | Tumor stage T4c (finding) |
+|67101007| TX category (finding)|
 
 3+|Node category finding (finding)
 |62455006 | N0 category (finding) |
