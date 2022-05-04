@@ -69,10 +69,33 @@ UICC-TNM-VERSION::Edition9::UICC TNM Versjon 9
 ----
 
 
+== Palpatory T-classification prostate
+Palpation of prostate is part of the examination of a patient under examination for cancer or other diseases in the organ. 
+The TNM classification is not well-suited for this. To classify as T1 you need histopatologic evidence which is not (yet) present at the outpatient clinic. 
+
+Thus for prostate cancer DIPS will use registry-specific coding system for this. KREMT is an acronym for the messaging portal for the Norwegian Cancer Registry. 
+
+.TNM-edition palpatory T in prostate
+[source]
+----
+KREMT-TNM-VERSION::PROSTATA_1_0::Kreftregisteret TNM prostata palpatorisk (v4.0)
+----
+
+.T-classification for palpatory primary tumor in prostate
+[source]
+----
+KREMT-PROSTATA-TNM-PALPATORISK::1::Ikke palpabel tumor (tilsvarende T0/T1)
+KREMT-PROSTATA-TNM-PALPATORISK::2::Tumor uten ekstraprostatisk vekst (tilsvarende T2)
+KREMT-PROSTATA-TNM-PALPATORISK::3::Ekstraprostatisk vekst (tilsvarende T3a)
+KREMT-PROSTATA-TNM-PALPATORISK::4::Innvekst i vesikler (tilsvarende T3b)
+KREMT-PROSTATA-TNM-PALPATORISK::5::Innvekst i omliggende vev (tilsvarende T4)
+KREMT-PROSTATA-TNM-PALPATORISK::6::Ikke vurdert / kan ikke vurderes (tilsvarende TX)
+----
+
 == Organ specific codes 
 The following list T-codes specific for prostate. 
 
-WARNING:: We do not recommend such specific codes for openEHR based systems. The semantic meaning of the codes will be defined by a combination of antatomical location and generic T-codes. 
+WARNING:: We do not recommend such specific codes for openEHR based systems. The semantic meaning of the codes will be defined by a combination of anatomical location and generic T-codes. 
 
 .SNOMED-CT binding for T classification of prostate cancer 
 [source]
